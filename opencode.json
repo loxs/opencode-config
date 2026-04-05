@@ -1,0 +1,19 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "svelte": {
+      "type": "remote",
+      "url": "https://mcp.svelte.dev/mcp"
+    },
+    "playwright": {
+      "type": "local",
+      "command": ["/opt/homebrew/bin/playwright-mcp"],
+      "enabled": true
+    },
+    "rust_rover": {
+      "type": "remote",
+      "url": "http://localhost:64342/sse",
+      "enabled": true
+    }
+  }
+}
