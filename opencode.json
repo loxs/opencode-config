@@ -6,8 +6,8 @@
       "url": "https://mcp.svelte.dev/mcp"
     },
     "playwright": {
-      "type": "local",
-      "command": ["/opt/homebrew/bin/playwright-mcp"],
+      "type": "remote",
+      "url": "http://localhost:8931/mcp",
       "enabled": true
     },
     "rust_rover": {
